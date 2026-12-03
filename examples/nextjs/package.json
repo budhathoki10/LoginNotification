@@ -1,0 +1,21 @@
+{
+  "name": "devnotify-example-nextjs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@kushal_b/devnotify": "file:../..",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "@types/react": "^19.0.0",
+    "@types/node": "^22.0.0"
+  }
+}
