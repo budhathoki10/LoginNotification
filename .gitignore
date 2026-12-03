@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+*.tgz
+.env
+.env.*
+!.env.example
+.consumer/
+.next/
+*.tsbuildinfo
+*.db
+*.db-journal
+package-report.json

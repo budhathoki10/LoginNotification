@@ -1,0 +1,18 @@
+{
+  "name": "devnotify-example-prisma",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "prisma generate && prisma db push",
+    "start": "tsx main.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.12.0",
+    "@kushal_b/devnotify": "file:../.."
+  },
+  "devDependencies": {
+    "prisma": "^6.12.0",
+    "tsx": "^4.0.0",
+    "typescript": "~5.9.3"
+  }
+}

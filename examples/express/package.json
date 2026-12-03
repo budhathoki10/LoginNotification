@@ -1,0 +1,19 @@
+{
+  "name": "devnotify-example-express",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx main.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "@kushal_b/devnotify": "file:../.."
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "~5.9.3",
+    "@types/node": "^22.0.0",
+    "@types/express": "^5.0.0"
+  }
+}
